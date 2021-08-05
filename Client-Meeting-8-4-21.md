@@ -5,14 +5,14 @@
 - Connect subscriptions to contacts of guild members
 - Can have two subs: quest creators and guild members, connect guild members to contacts and disallowing unsubscribed users from being able to create quests or assign quests
 
-## **Bug Maintenance**
+## **Bug Maintenance?**
 - After you create party record, has section that pops up saying party was created and will let you go to party page or return, if you try to enter data into the input data on the same page; could try to change to not allow resubmitting by updating it to outputTexts
 - On guild hall page with associated party and quest, if there's a quest without associated party, the party's section will spawn a blank row in the table of associated party; don't want that to show up
 - Associate facilities with items on the page and add items associated with those facilities; services from facilities
 - Delete, or modify quest if a party has failed to complete it
 - Minimization function of the create a party filter for party list page
 
-## **Deployment Issues**
+## **Deployment Issues?**
 - Rules requiring emails
 - Pages wouldn't load after deployment; may not be an issue
 
