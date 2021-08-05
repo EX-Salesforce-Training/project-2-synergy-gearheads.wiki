@@ -13,16 +13,16 @@ Quest Page Successful Submission<br/>
 
 ## **Overall Steps**
 1. Migrate Visualforce to Aura Component
-a. Adjust Apex Controller as required
-b. JavaScript Controller for feature?
-c. Testing Coverage - Target: 100%
-d. Estimation: Done by end of Week 1 Sprint
-e. Take into account Sales and Service Cloud features and make sure they weren't affected by our changes; if they were: make them work again
+- Adjust Apex Controller as required
+- JavaScript Controller for feature?
+- Testing Coverage - Target: 100%
+- Estimation: Done by end of Week 1 Sprint
+- Take into account Sales and Service Cloud features and make sure they weren't affected by our changes; if they were: make them work again
 2. Create New Aura Components for additional features
-a. Create Apex Controller
-b. Create JavaScript Controller
-c. Testing Coverage - Target: 100%
-d. Estimation: Done by 8/13
+- Create Apex Controller
+- Create JavaScript Controller
+- Testing Coverage - Target: 100%
+- Estimation: Done by 8/13
 3. Additional declarative customization to support features
 - Estimation: Done by 8/17
 4. Continued support for Sales and Service Cloud to make sure new layout is supported
