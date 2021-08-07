@@ -3,8 +3,8 @@ We are taking Earth Wind and Amplifire's Project 1 and adding onto it.
 
 [Project Requirements](https://github.com/EX-Salesforce-Training/project-2-synergy-gearheads/wiki/Project-2-Requirements)<br/>
 [Original Project Repo](https://github.com/EX-Salesforce-Training/Earth-Wind-and-Amplifire-Project-1/wiki)<br/>
-[Sprint Plan Outline](https://github.com/EX-Salesforce-Training/project-2-synergy-gearheads/wiki/Sprint-Plan-Outline)
-[Guildmaster Design](https://github.com/EX-Salesforce-Training/project-2-synergy-gearheads/wiki/Guildmaster-Design-Document)
+[Sprint Plan Outline](https://github.com/EX-Salesforce-Training/project-2-synergy-gearheads/wiki/Sprint-Plan-Outline)<br/>
+[Guildmaster Design](https://github.com/EX-Salesforce-Training/project-2-synergy-gearheads/wiki/Guildmaster-Design-Document)<br/>
 
 ## **Week 1**
 [Client Meeting 8/4/21](https://github.com/EX-Salesforce-Training/project-2-synergy-gearheads/wiki/Client-Meeting-8-4-21)<br/>
