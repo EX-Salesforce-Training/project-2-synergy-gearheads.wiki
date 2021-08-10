@@ -14,3 +14,4 @@ We are taking Earth Wind and Amplifire's Project 1 and adding onto it.
 [8/5/21 Standup](https://github.com/EX-Salesforce-Training/project-2-synergy-gearheads/wiki/8-5-21-Standup)<br/>
 [8/6/21 Standup](https://github.com/EX-Salesforce-Training/project-2-synergy-gearheads/wiki/8-6-21-Standup)<br/>
 [8/9/21 Standup](https://github.com/EX-Salesforce-Training/project-2-synergy-gearheads/wiki/8-9-21-Standup)<br/>
+[8/10/21](https://github.com/EX-Salesforce-Training/project-2-synergy-gearheads/wiki/8-10-21-Standup)<br/>
