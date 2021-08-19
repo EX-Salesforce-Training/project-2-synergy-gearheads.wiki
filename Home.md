@@ -1,4 +1,5 @@
-Welcome to the Project 2 Synergy Gearheads Repo!<br/>
+### Welcome to the Project 2 Synergy Gearheads Repo!<br/>
+<br/>
 We are taking Earth Wind and Amplifire's Project 1 and adding onto it.
 
 ### [Presentation Slides](https://docs.google.com/presentation/d/1lpa7f1LCaPVbAotfeuY-U8_BI-zkbilSct_JUu5RXvk/edit?usp=sharing)
